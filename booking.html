@@ -1,0 +1,61 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Foods Win Win — Puntos de retiro</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="row">
+      <a class="icon-btn" href="index.html">←</a>
+      <div class="brand"><div class="logo">WW</div><div>Pinamar</div></div>
+      <a class="icon-btn" href="checkout.html">🛒<span data-cart-badge></span></a>
+    </div>
+  </header>
+
+  <div class="banner">
+    <div class="slide" style="height:180px;display:flex;flex-direction:column;justify-content:flex-end">
+      <div class="badge">Mapa (demo)</div>
+      <h2 style="font-size:18px">Supermercados y panaderías cercanas</h2>
+    </div>
+  </div>
+
+  <div class="container">
+    <div style="display:flex;gap:10px;margin-bottom:10px">
+      <button class="btn secondary">Filtrar</button>
+      <button class="btn secondary">Ordenar</button>
+      <div style="margin-left:auto;color:#9aa3b5">3 resultados</div>
+    </div>
+    <div data-store-list class="grid"></div>
+  </div>
+
+  <nav class="bottom-nav">
+    <a href="index.html">🏠</a>
+    <a href="booking.html">📍</a>
+    <a href="checkout.html">🛒</a>
+    <a href="#" data-open-about>❤️</a>
+  </nav>
+
+  <div class="modal" id="about">
+    <div class="sheet">
+      <div class="hd">
+        <strong>Valores en acción</strong>
+        <button class="icon-btn" data-close>✖</button>
+      </div>
+      <div class="bd">
+        <ul>
+          <li><strong>Simplicidad útil:</strong> selección en 1 clic.</li>
+          <li><strong>Transparencia:</strong> mostrás rating y distancia.</li>
+          <li><strong>Confianza:</strong> retiro validado con QR en checkout.</li>
+          <li><strong>Impacto:</strong> sumás al ahorro local.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

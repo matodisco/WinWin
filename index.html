@@ -1,0 +1,116 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Foods Win Win — Catálogo</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="row">
+      <div class="brand">
+        <div class="logo">WW</div>
+        <div>
+          Foods Win Win
+          <span class="sub">Menos merma, más ahorro</span>
+        </div>
+      </div>
+      <div class="search">
+        <input data-search placeholder="Buscar productos o categorías"/>
+        <button class="icon-btn" title="Acerca" data-open-about>ℹ️</button>
+      </div>
+      <a class="icon-btn" href="checkout.html" title="Carrito">🛒<span data-cart-badge style="margin-left:4px"></span></a>
+    </div>
+    <div class="tabs">
+      <div class="tab active">Favoritos</div>
+      <div class="tab">Historial</div>
+      <div class="tab">Seguidos</div>
+    </div>
+  </header>
+
+  <div class="banner">
+    <div class="slide">
+      <div class="badge">Próximos a vencer</div>
+      <h2>Aprovechá excedentes cerca tuyo<br/>con hasta 50% OFF</h2>
+    </div>
+  </div>
+
+  <div class="notice">
+    <strong>Transparencia:</strong> mostrás fecha, lote y condiciones. Retiro validado con QR. Pagos seguros.
+  </div>
+
+  <section class="section">
+    <h3>Frutas y verduras</h3>
+    <div class="row-scroll">
+      <div class="chip"><div>🍐</div><small>Pera</small></div>
+      <div class="chip"><div>🍉</div><small>Sandía</small></div>
+      <div class="chip"><div>🍅</div><small>Tomate</small></div>
+      <div class="chip"><div>🍞</div><small>Pan</small></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Productos</h3>
+    <div class="grid" data-grid></div>
+  </section>
+
+  <nav class="bottom-nav">
+    <a href="index.html">🏠</a>
+    <a href="booking.html">📍</a>
+    <a href="checkout.html">🛒</a>
+    <a href="#" data-open-about>❤️</a>
+  </nav>
+
+  <footer class="footer">
+    <div style="max-width:680px;margin:0 auto;text-align:left">
+      <div class="kpi">
+        <div class="item"><span>Merma evitada</span><strong>+0,0 Kg (demo)</strong></div>
+        <div class="item"><span>Familias que ahorran</span><strong>+0 (demo)</strong></div>
+        <div class="item"><span>Comercios activos</span><strong>3</strong></div>
+      </div>
+      <p style="margin-top:10px;color:#9aa3b5">Prototipo educativo — Cultura: Simplicidad útil • Transparencia • Confianza • Impacto • Respeto local • Aprendizaje continuo.</p>
+    </div>
+  </footer>
+
+  <!-- About Modal -->
+  <div class="modal" id="about">
+    <div class="sheet">
+      <div class="hd">
+        <strong>Propósito y Cultura</strong>
+        <button class="icon-btn" data-close>✖</button>
+      </div>
+      <div class="bd">
+        <div class="card">
+          <div class="content">
+            <strong>Misión</strong>
+            <p>Transformar excedentes de supermercados en compras seguras y accesibles para consumidores cercanos y de presupuesto cuidado.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="content">
+            <strong>Visión</strong>
+            <p>Ser la plataforma de referencia en Argentina para la rotación rápida de productos próximos a vencer, con impacto medible y operación transparente.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="content">
+            <strong>Valores</strong>
+            <ul>
+              <li>Simplicidad útil</li>
+              <li>Transparencia (fecha, lote, condiciones)</li>
+              <li>Confianza (QR y pagos seguros)</li>
+              <li>Impacto (menos merma y más ahorro)</li>
+              <li>Respeto local (dinámica costera)</li>
+              <li>Aprendizaje continuo (medimos y mejoramos)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

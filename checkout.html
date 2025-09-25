@@ -1,0 +1,91 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Foods Win Win — Pago</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="row">
+      <a class="icon-btn" href="index.html">←</a>
+      <div class="brand"><div class="logo">WW</div><div>Pantalla de pago</div></div>
+      <a class="icon-btn" href="booking.html" title="Puntos de retiro">📍</a>
+      <a class="icon-btn" href="checkout.html" title="Carrito">🛒<span data-cart-badge></span></a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <div class="content" style="display:grid;gap:8px">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div><strong>Entrega</strong><div style="color:#9aa3b5;font-size:12px" data-shop>Elegí un punto de retiro</div></div>
+          <a class="btn secondary" href="booking.html">Cambiar</a>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div><strong>Pago</strong><div style="color:#9aa3b5;font-size:12px" data-pay>—</div></div>
+          <button class="btn secondary" onclick="alert('Demo: método fijo (Visa *1234)')">Editar</button>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div><strong>Promociones</strong></div>
+          <div style="display:flex;gap:8px">
+            <input data-promo placeholder="Código (ej: WIN10)" style="padding:8px;border:1px solid #2a2b31;border-radius:8px;background:#101115;color:#fff"/>
+            <button class="btn secondary" data-apply-promo>Aplicar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="margin:16px 0">Artículos</h3>
+    <div class="grid" data-cart-list></div>
+
+    <div class="card" style="margin-top:12px">
+      <div class="content">
+        <div class="price-row"><div>Subtotal</div><div data-subtotal>$ 0</div></div>
+        <div class="price-row"><div>Impuestos</div><div data-taxes>$ 0</div></div>
+        <div class="price-row"><strong>Total</strong><strong data-total>$ 0</strong></div>
+        <button class="btn full" data-show-qr>Hacer pedido</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="bottom-nav">
+    <a href="index.html">🏠</a>
+    <a href="booking.html">📍</a>
+    <a href="checkout.html">🛒</a>
+    <a href="#" data-open-about>❤️</a>
+  </nav>
+
+  <!-- About modal reused -->
+  <div class="modal" id="about">
+    <div class="sheet">
+      <div class="hd">
+        <strong>Propósito y Cultura</strong>
+        <button class="icon-btn" data-close>✖</button>
+      </div>
+      <div class="bd">
+        <p>Foods Win Win existe para transformar excedentes en acceso: que los alimentos aptos no se pierdan y lleguen, a tiempo y cerca, a quienes valoran el ahorro sin resignar calidad.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- QR modal -->
+  <div class="modal" id="qr">
+    <div class="sheet">
+      <div class="hd">
+        <strong>Retiro validado con QR</strong>
+        <button class="icon-btn" data-close>✖</button>
+      </div>
+      <div class="bd" style="text-align:center">
+        <p>Mostrá este código en el comercio para retirar tu pedido:</p>
+        <div style="font-size:28px;letter-spacing:2px;background:#121318;border:1px dashed #2c2f36;padding:16px;border-radius:12px;display:inline-block" data-qr-code>WINWIN-XXXXXX</div>
+        <p style="color:#9aa3b5">Demo: código aleatorio, sin pagos reales.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
